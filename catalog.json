@@ -1,4 +1,140 @@
-https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/s/Orchard.Nitro.zip
-https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/d/OpenMyau.zip
-https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/sa/DonutSMP.zip
-https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/z/Meteor.zip
+{
+    "schema":  1,
+    "name":  "Doritos Modpacks",
+    "description":  "Official Doritos modpacks",
+    "modpacks":  [
+                     {
+                         "id":  "donutsmp",
+                         "name":  "DonutSMP",
+                         "version":  "1.0.0",
+                         "description":  "DonutSMP modpack.",
+                         "minecraftVersion":  "1.21.11",
+                         "loader":  "Fabric",
+                         "loaderVersion":  "0.19.5",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/sa/DonutSMP.zip",
+                         "sha1":  "3abe0adf01d63d3e8c63eb9fc89da15e0d7a1545",
+                         "size":  60377644,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#F28CA6",
+                         "tags":  [
+                                      "fabric",
+                                      "1.21.11",
+                                      "smp"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  true
+                     },
+                     {
+                         "id":  "epitaph",
+                         "name":  "Epitaph",
+                         "version":  "1.0.0",
+                         "description":  "Epitaph modpack.",
+                         "minecraftVersion":  "1.21.11",
+                         "loader":  "Fabric",
+                         "loaderVersion":  "0.19.5",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/vb/Epitaph.zip",
+                         "sha1":  "60f8e83082920bd159531ba28bf0aa8fd0747fc0",
+                         "size":  13482670,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#9B6DFF",
+                         "tags":  [
+                                      "fabric",
+                                      "1.21.11"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  true
+                     },
+                     {
+                         "id":  "meteor",
+                         "name":  "Meteor",
+                         "version":  "1.0.0",
+                         "description":  "Meteor modpack.",
+                         "minecraftVersion":  "1.21.11",
+                         "loader":  "Fabric",
+                         "loaderVersion":  "0.18.4",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/z/Meteor.zip",
+                         "sha1":  "99d20811850099638806e0665dd0a39d82214c28",
+                         "size":  99785695,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#4DD0E1",
+                         "tags":  [
+                                      "fabric",
+                                      "1.21.11"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "openmyau",
+                         "name":  "OpenMyau",
+                         "version":  "1.0.0",
+                         "description":  "OpenMyau modpack.",
+                         "minecraftVersion":  "1.8.9",
+                         "loader":  "Forge",
+                         "loaderVersion":  "11.15.1.2318",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/d/OpenMyau.zip",
+                         "sha1":  "763c9e41c57100ade03388008567148be1dbd302",
+                         "size":  187320546,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#7ED957",
+                         "tags":  [
+                                      "forge",
+                                      "1.8.9"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "orchard-nitro",
+                         "name":  "Orchard Nitro",
+                         "version":  "1.0.0",
+                         "description":  "Orchard Nitro modpack.",
+                         "minecraftVersion":  "1.21.11",
+                         "loader":  "Fabric",
+                         "loaderVersion":  "0.19.3",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/s/Orchard.Nitro.zip",
+                         "sha1":  "0947d0385baa7a0645925cd3a6d3c5ec7b765c20",
+                         "size":  32593559,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#FF9A2E",
+                         "tags":  [
+                                      "fabric",
+                                      "1.21.11"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  false
+                     },
+                     {
+                         "id":  "raven-bs",
+                         "name":  "Raven BS",
+                         "version":  "1.0.0",
+                         "description":  "Raven BS modpack.",
+                         "minecraftVersion":  "1.8.9",
+                         "loader":  "Forge",
+                         "loaderVersion":  "11.15.1.2318",
+                         "downloadUrl":  "https://github.com/przemek12r-hue/doritoslauncher-modpacks/releases/download/vb/Raven.BS.zip",
+                         "sha1":  "9a0d7f68f37071ccd12c68e8fc5b95bc7121e1b8",
+                         "size":  2371851,
+                         "bannerUrl":  null,
+                         "iconUrl":  null,
+                         "accentColor":  "#E35D5D",
+                         "tags":  [
+                                      "forge",
+                                      "1.8.9"
+                                  ],
+                         "updatedAt":  "2026-12-05",
+                         "changelog":  "Initial release",
+                         "featured":  false
+                     }
+                 ]
+}
